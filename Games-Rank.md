@@ -3,7 +3,12 @@ Site para avaliação de games. Ao logar (facebook, google ou login próprio), o
 
 
 ## Tarefas
-Definição do layout (template)
-Criação da página inicial (logado)
-Criação da página inicial (deslogado)
-Página de busca de jogos (parecido com o site da nuuvem)
+* Definição do layout (template)
+* Criação da página inicial (logado)
+* Criação da página inicial (deslogado)
+* Página de busca de jogos (parecido com o site da nuuvem)
+* Página de visualização do jogo (descrição, imagens, vídeos, plataformas disponíveis)
+* Função adicionar na biblioteca (joguei, estou jogando, jogarei)
+* Avaliação dos jogos (na própria página de vis. do jogo)
+* comentário do jogo e das avaliações.
+* Página de biblioteca de jogos

@@ -10,8 +10,8 @@ Site para avaliação de games. Ao logar (facebook, google ou login próprio), o
 * Página de visualização do jogo (descrição, imagens, vídeos, plataformas disponíveis)
 * Função adicionar na biblioteca (joguei, estou jogando, jogarei)
 * Avaliação dos jogos (na própria página de vis. do jogo)
-* comentário do jogo e das avaliações.
+* Comentário do jogo e das avaliações.
 * Página de biblioteca de jogos
 * Página "Meu Perfil"
-* Buscar usuários;
+* Buscar usuários
 * Visualizar perfil de usuários
